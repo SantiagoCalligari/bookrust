@@ -1,0 +1,9 @@
+[package]
+name = "bookrust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rusqlite = { version = "0.39.0", features = ["bundled"] }
+rocket = { version = "0.5.1", features = ["json"] }
+xdg = "3.0.0"
